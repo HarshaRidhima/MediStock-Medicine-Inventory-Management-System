@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MediStock | Medicine Inventory System</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand"><div class="brand-icon">✚</div><div><strong>MediStock</strong><small>Inventory System</small></div></div>
+      <nav id="nav">
+        <button class="nav-link active" data-page="dashboard"><span>▦</span>Dashboard</button>
+        <button class="nav-link" data-page="medicines"><span>◈</span>Medicines</button>
+        <button class="nav-link" data-page="suppliers"><span>♧</span>Suppliers</button>
+        <button class="nav-link" data-page="batches"><span>⬡</span>Batches &amp; Expiry</button>
+        <button class="nav-link" data-page="purchases"><span>🛒</span>Purchases</button>
+        <button class="nav-link" data-page="movements"><span>⇄</span>Stock Movements</button>
+        <button class="nav-link" data-page="reports"><span>▤</span>Reports</button>
+      </nav>
+      <div class="profile"><div class="avatar">H</div><div><strong>Harsha ridhima pappala</strong><small>Admin</small></div></div>
+    </aside>
+    <main class="main">
+      <header class="topbar"><div class="mobile-brand">MediStock</div><div class="crumb" id="crumb">Dashboard</div><div class="top-actions"><span class="status-dot"></span><span>Inventory workspace</span><button class="user-chip">H</button></div></header>
+      <section id="content" class="content"></section>
+    </main>
+  </div>
+  <div id="modal-root"></div>
+  <script src="app.js"></script>
+</body>
+</html>
